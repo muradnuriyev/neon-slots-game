@@ -1,0 +1,4 @@
+/* Basic demo styles for the public sample */
+html, body { margin: 0; padding: 0; background: #1e1e1e; height: 100%; }
+canvas { display: block; margin: 0 auto; outline: none; }
+
